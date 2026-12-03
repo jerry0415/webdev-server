@@ -1,6 +1,6 @@
 import UsersDao from "./dao";
 
-export default function UserRoutes(app, db) {
+export default function UserRoutes(app) {
   const dao = UsersDao();
 
   const signin = async (req, res) => {
